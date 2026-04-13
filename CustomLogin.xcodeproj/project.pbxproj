@@ -7,15 +7,26 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		8DA831602F8D7A6E0005D8E1 /* Utilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DA8315F2F8D7A6E0005D8E1 /* Utilities.swift */; };
 		8DADAA582F7D99CC00A4DEFB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DADAA572F7D99CC00A4DEFB /* AppDelegate.swift */; };
 		8DADAA5A2F7D99CC00A4DEFB /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DADAA592F7D99CC00A4DEFB /* SceneDelegate.swift */; };
 		8DADAA5C2F7D99CC00A4DEFB /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DADAA5B2F7D99CC00A4DEFB /* ViewController.swift */; };
 		8DADAA5F2F7D99CC00A4DEFB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8DADAA5D2F7D99CC00A4DEFB /* Main.storyboard */; };
 		8DADAA612F7D99CE00A4DEFB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8DADAA602F7D99CE00A4DEFB /* Assets.xcassets */; };
 		8DADAA642F7D99CE00A4DEFB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8DADAA622F7D99CE00A4DEFB /* LaunchScreen.storyboard */; };
+		8DADAA6D2F7D9AB600A4DEFB /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DADAA6C2F7D9AB600A4DEFB /* HomeViewController.swift */; };
+		8DADAA6F2F7D9ACB00A4DEFB /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DADAA6E2F7D9ACB00A4DEFB /* LoginViewController.swift */; };
+		8DADAA712F7D9AE400A4DEFB /* SignUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DADAA702F7D9AE400A4DEFB /* SignUpViewController.swift */; };
+		8DB6E2C02F7F09CC00E06246 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 8DB6E2BF2F7F09CC00E06246 /* FirebaseAnalytics */; };
+		8DB6E2C22F7F09CC00E06246 /* FirebaseAnalyticsSwift-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = 8DB6E2C12F7F09CC00E06246 /* FirebaseAnalyticsSwift-Beta */; };
+		8DB6E2C42F7F09CC00E06246 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 8DB6E2C32F7F09CC00E06246 /* FirebaseAuth */; };
+		8DB6E2C62F7F09CC00E06246 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 8DB6E2C52F7F09CC00E06246 /* FirebaseDatabase */; };
+		8DB6E2C82F7F09CC00E06246 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 8DB6E2C72F7F09CC00E06246 /* FirebaseFirestore */; };
+		8DB6E2CA2F7F09F300E06246 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8DB6E2C92F7F09F300E06246 /* GoogleService-Info.plist */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		8DA8315F2F8D7A6E0005D8E1 /* Utilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utilities.swift; sourceTree = "<group>"; };
 		8DADAA542F7D99CC00A4DEFB /* CustomLogin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CustomLogin.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8DADAA572F7D99CC00A4DEFB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		8DADAA592F7D99CC00A4DEFB /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -24,6 +35,10 @@
 		8DADAA602F7D99CE00A4DEFB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		8DADAA632F7D99CE00A4DEFB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		8DADAA652F7D99CE00A4DEFB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8DADAA6C2F7D9AB600A4DEFB /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		8DADAA6E2F7D9ACB00A4DEFB /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		8DADAA702F7D9AE400A4DEFB /* SignUpViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpViewController.swift; sourceTree = "<group>"; };
+		8DB6E2C92F7F09F300E06246 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -31,12 +46,25 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8DB6E2C22F7F09CC00E06246 /* FirebaseAnalyticsSwift-Beta in Frameworks */,
+				8DB6E2C42F7F09CC00E06246 /* FirebaseAuth in Frameworks */,
+				8DB6E2C62F7F09CC00E06246 /* FirebaseDatabase in Frameworks */,
+				8DB6E2C82F7F09CC00E06246 /* FirebaseFirestore in Frameworks */,
+				8DB6E2C02F7F09CC00E06246 /* FirebaseAnalytics in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		8DA8315E2F8D7A4C0005D8E1 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				8DA8315F2F8D7A6E0005D8E1 /* Utilities.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
 		8DADAA4B2F7D99CB00A4DEFB = {
 			isa = PBXGroup;
 			children = (
@@ -56,15 +84,28 @@
 		8DADAA562F7D99CC00A4DEFB /* CustomLogin */ = {
 			isa = PBXGroup;
 			children = (
+				8DA8315E2F8D7A4C0005D8E1 /* Helpers */,
 				8DADAA572F7D99CC00A4DEFB /* AppDelegate.swift */,
 				8DADAA592F7D99CC00A4DEFB /* SceneDelegate.swift */,
-				8DADAA5B2F7D99CC00A4DEFB /* ViewController.swift */,
+				8DADAA6B2F7D9A8700A4DEFB /* ViewControllers */,
 				8DADAA5D2F7D99CC00A4DEFB /* Main.storyboard */,
 				8DADAA602F7D99CE00A4DEFB /* Assets.xcassets */,
 				8DADAA622F7D99CE00A4DEFB /* LaunchScreen.storyboard */,
 				8DADAA652F7D99CE00A4DEFB /* Info.plist */,
+				8DB6E2C92F7F09F300E06246 /* GoogleService-Info.plist */,
 			);
 			path = CustomLogin;
+			sourceTree = "<group>";
+		};
+		8DADAA6B2F7D9A8700A4DEFB /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				8DADAA702F7D9AE400A4DEFB /* SignUpViewController.swift */,
+				8DADAA6E2F7D9ACB00A4DEFB /* LoginViewController.swift */,
+				8DADAA6C2F7D9AB600A4DEFB /* HomeViewController.swift */,
+				8DADAA5B2F7D99CC00A4DEFB /* ViewController.swift */,
+			);
+			path = ViewControllers;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -83,6 +124,13 @@
 			dependencies = (
 			);
 			name = CustomLogin;
+			packageProductDependencies = (
+				8DB6E2BF2F7F09CC00E06246 /* FirebaseAnalytics */,
+				8DB6E2C12F7F09CC00E06246 /* FirebaseAnalyticsSwift-Beta */,
+				8DB6E2C32F7F09CC00E06246 /* FirebaseAuth */,
+				8DB6E2C52F7F09CC00E06246 /* FirebaseDatabase */,
+				8DB6E2C72F7F09CC00E06246 /* FirebaseFirestore */,
+			);
 			productName = CustomLogin;
 			productReference = 8DADAA542F7D99CC00A4DEFB /* CustomLogin.app */;
 			productType = "com.apple.product-type.application";
@@ -111,6 +159,9 @@
 				Base,
 			);
 			mainGroup = 8DADAA4B2F7D99CB00A4DEFB;
+			packageReferences = (
+				8DB6E2BE2F7F09CC00E06246 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			productRefGroup = 8DADAA552F7D99CC00A4DEFB /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -126,6 +177,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				8DADAA642F7D99CE00A4DEFB /* LaunchScreen.storyboard in Resources */,
+				8DB6E2CA2F7F09F300E06246 /* GoogleService-Info.plist in Resources */,
 				8DADAA612F7D99CE00A4DEFB /* Assets.xcassets in Resources */,
 				8DADAA5F2F7D99CC00A4DEFB /* Main.storyboard in Resources */,
 			);
@@ -138,9 +190,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8DADAA712F7D9AE400A4DEFB /* SignUpViewController.swift in Sources */,
 				8DADAA5C2F7D99CC00A4DEFB /* ViewController.swift in Sources */,
+				8DA831602F8D7A6E0005D8E1 /* Utilities.swift in Sources */,
 				8DADAA582F7D99CC00A4DEFB /* AppDelegate.swift in Sources */,
 				8DADAA5A2F7D99CC00A4DEFB /* SceneDelegate.swift in Sources */,
+				8DADAA6F2F7D9ACB00A4DEFB /* LoginViewController.swift in Sources */,
+				8DADAA6D2F7D9AB600A4DEFB /* HomeViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -358,6 +414,45 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8DB6E2BE2F7F09CC00E06246 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = exactVersion;
+				version = 8.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8DB6E2BF2F7F09CC00E06246 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8DB6E2BE2F7F09CC00E06246 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		8DB6E2C12F7F09CC00E06246 /* FirebaseAnalyticsSwift-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8DB6E2BE2F7F09CC00E06246 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAnalyticsSwift-Beta";
+		};
+		8DB6E2C32F7F09CC00E06246 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8DB6E2BE2F7F09CC00E06246 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		8DB6E2C52F7F09CC00E06246 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8DB6E2BE2F7F09CC00E06246 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		8DB6E2C72F7F09CC00E06246 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8DB6E2BE2F7F09CC00E06246 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8DADAA4C2F7D99CB00A4DEFB /* Project object */;
 }
